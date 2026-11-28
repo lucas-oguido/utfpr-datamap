@@ -1,0 +1,546 @@
+{
+ "data_coleta": "2026-11-25",
+ "fonte": "Bus2 – sistema oficial de horários e itinerários do transporte coletivo de Londrina (link no site da CMTU)",
+ "url": "https://bus2.info/2you/#/2fvn7",
+ "criterio": "Linhas com parada a até 1,5 km do centro da UTFPR",
+ "linhas": [
+  {
+   "numero": "096",
+   "nome": "Corujão Guilherme Pires / Acquaville / Interlagos",
+   "obs": "O horário da 00:30 saindo do Terminal Central é Via Garcia",
+   "dmin_m": 59,
+   "variantes": [
+    "Terminal Central - Via Garcia",
+    "Terminal Central"
+   ],
+   "horarios": [
+    {
+     "sentido": "Saída Bairro",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 5,
+       "primeira": "00:45",
+       "ultima": "04:45"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 5,
+       "primeira": "00:45",
+       "ultima": "04:45"
+      },
+      {
+       "dias": "Domingos e Feriados",
+       "partidas": 5,
+       "primeira": "03:45",
+       "ultima": "02:45"
+      }
+     ]
+    },
+    {
+     "sentido": "Saída Terminal Central",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 5,
+       "primeira": "01:30",
+       "ultima": "00:30"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 5,
+       "primeira": "01:30",
+       "ultima": "00:30"
+      },
+      {
+       "dias": "Domingos e Feriados",
+       "partidas": 5,
+       "primeira": "01:30",
+       "ultima": "00:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": "113",
+   "nome": "Tauá",
+   "obs": "Via Pioneiro - (não atende o Tauá)",
+   "dmin_m": 59,
+   "variantes": [
+    "Acquaville",
+    "Terminal Central",
+    "Terminal Central",
+    "Acquaville - Via Pioneiros"
+   ],
+   "horarios": [
+    {
+     "sentido": "Saída Acquaville",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 82,
+       "primeira": "05:20",
+       "ultima": "23:30"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 37,
+       "primeira": "05:30",
+       "ultima": "23:25"
+      },
+      {
+       "dias": "Domingos e Feriados",
+       "partidas": 31,
+       "primeira": "05:25",
+       "ultima": "23:32"
+      }
+     ]
+    },
+    {
+     "sentido": "Saída UTFPR",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 2,
+       "primeira": "22:00",
+       "ultima": "22:20"
+      }
+     ]
+    },
+    {
+     "sentido": "Terminal Central",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 77,
+       "primeira": "05:50",
+       "ultima": "00:00"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 37,
+       "primeira": "00:00",
+       "ultima": "23:30"
+      },
+      {
+       "dias": "Domingos e Feriados",
+       "partidas": 30,
+       "primeira": "06:00",
+       "ultima": "00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": "112",
+   "nome": "Alexandre Urbanas",
+   "obs": "",
+   "dmin_m": 656,
+   "variantes": [
+    "Terminal Central - Via Laranjeiras",
+    "Alexandre Urbanas - Via São João",
+    "Alexandre Urbanas - Via Laranjeiras",
+    "Terminal Central - Via São João"
+   ],
+   "horarios": [
+    {
+     "sentido": "Saída Alexandre Urbanas",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 54,
+       "primeira": "05:20",
+       "ultima": "23:34"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 37,
+       "primeira": "05:20",
+       "ultima": "23:55"
+      },
+      {
+       "dias": "Domingos e Feriados",
+       "partidas": 31,
+       "primeira": "05:30",
+       "ultima": "00:00"
+      }
+     ]
+    },
+    {
+     "sentido": "Saída Terminal Central",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 53,
+       "primeira": "00:00",
+       "ultima": "23:33"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 36,
+       "primeira": "06:00",
+       "ultima": "00:00"
+      },
+      {
+       "dias": "Domingos e Feriados",
+       "partidas": 31,
+       "primeira": "05:50",
+       "ultima": "00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": "100",
+   "nome": "Alemanha",
+   "obs": "",
+   "dmin_m": 1043,
+   "variantes": [
+    "Jd. Alemanha"
+   ],
+   "horarios": [
+    {
+     "sentido": "Saída Jardim Alemanha",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 18,
+       "primeira": "06:37",
+       "ultima": "23:31"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 6,
+       "primeira": "06:35",
+       "ultima": "19:25"
+      },
+      {
+       "dias": "Domingos e Feriados",
+       "partidas": 4,
+       "primeira": "06:33",
+       "ultima": "19:28"
+      }
+     ]
+    },
+    {
+     "sentido": "Saída Terminal Central",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 19,
+       "primeira": "06:10",
+       "ultima": "00:00"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 6,
+       "primeira": "06:10",
+       "ultima": "19:00"
+      },
+      {
+       "dias": "Domingos e Feriados",
+       "partidas": 4,
+       "primeira": "06:10",
+       "ultima": "19:05"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": "103",
+   "nome": "Santa Fé",
+   "obs": "",
+   "dmin_m": 1063,
+   "variantes": [
+    "Centrasil - Via Noel Rosa",
+    "Terminal Central - Via Noel Rosa (Centrasil)",
+    "Terminal Central - Via Noel Rosa",
+    "Jd. Santa Fé - Via Noel Rosa",
+    "Jd. Santa Fé - Via Mangaba",
+    "Terminal Central - Via Mangaba"
+   ],
+   "horarios": [
+    {
+     "sentido": "Saída Centrasil",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 1,
+       "primeira": "16:18",
+       "ultima": "16:18"
+      }
+     ]
+    },
+    {
+     "sentido": "Saída Jd. Santa Fé",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 37,
+       "primeira": "05:05",
+       "ultima": "23:28"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 29,
+       "primeira": "04:53",
+       "ultima": "23:26"
+      },
+      {
+       "dias": "Domingos e Feriados",
+       "partidas": 22,
+       "primeira": "04:53",
+       "ultima": "23:35"
+      }
+     ]
+    },
+    {
+     "sentido": "Saída Terminal Central",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 38,
+       "primeira": "00:00",
+       "ultima": "23:05"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 30,
+       "primeira": "00:00",
+       "ultima": "23:00"
+      },
+      {
+       "dias": "Domingos e Feriados",
+       "partidas": 23,
+       "primeira": "04:30",
+       "ultima": "00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": "106",
+   "nome": "Guilherme Pires",
+   "obs": "",
+   "dmin_m": 1267,
+   "variantes": [
+    "Guilherme Pires - Via Antares",
+    "Terminal Central - Via H.U"
+   ],
+   "horarios": [
+    {
+     "sentido": "Saída Guilherme Pires",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 83,
+       "primeira": "05:18",
+       "ultima": "23:55"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 40,
+       "primeira": "05:25",
+       "ultima": "23:55"
+      },
+      {
+       "dias": "Domingos e Feriados",
+       "partidas": 38,
+       "primeira": "05:30",
+       "ultima": "23:55"
+      }
+     ]
+    },
+    {
+     "sentido": "Saída Terminal Central",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 79,
+       "primeira": "00:00",
+       "ultima": "23:30"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 39,
+       "primeira": "00:00",
+       "ultima": "23:31"
+      },
+      {
+       "dias": "Domingos e Feriados",
+       "partidas": 38,
+       "primeira": "05:30",
+       "ultima": "00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": "104",
+   "nome": "Interlagos",
+   "obs": "",
+   "dmin_m": 1303,
+   "variantes": [
+    "Jd. Interlagos - Via Morumbi",
+    "Terminal Central",
+    "Jd. Interlagos - Via Santa Terezinha"
+   ],
+   "horarios": [
+    {
+     "sentido": "Saída Jd. Interlagos",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 46,
+       "primeira": "05:15",
+       "ultima": "23:38"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 43,
+       "primeira": "05:20",
+       "ultima": "23:27"
+      },
+      {
+       "dias": "Domingos e Feriados",
+       "partidas": 28,
+       "primeira": "05:30",
+       "ultima": "23:40"
+      }
+     ]
+    },
+    {
+     "sentido": "Saída Terminal Central",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 45,
+       "primeira": "05:37",
+       "ultima": "00:00"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 42,
+       "primeira": "00:00",
+       "ultima": "23:07"
+      },
+      {
+       "dias": "Domingos e Feriados",
+       "partidas": 28,
+       "primeira": "06:00",
+       "ultima": "00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "numero": "913",
+   "nome": "Robert Koch / Gleba Palhano",
+   "obs": "",
+   "dmin_m": 1460,
+   "variantes": [
+    "Terminal Shopping Catuaí",
+    "Terminal Shopping Catuaí - Atende UEL"
+   ],
+   "horarios": [
+    {
+     "sentido": "Ernani Moura Lima",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 34,
+       "primeira": "05:27",
+       "ultima": "18:35"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 34,
+       "primeira": "05:46",
+       "ultima": "21:31"
+      }
+     ]
+    },
+    {
+     "sentido": "Hospital Evangélico",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 32,
+       "primeira": "05:55",
+       "ultima": "19:05"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 34,
+       "primeira": "06:13",
+       "ultima": "21:58"
+      }
+     ]
+    },
+    {
+     "sentido": "Hospital Evangélico",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 32,
+       "primeira": "07:05",
+       "ultima": "22:35"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 32,
+       "primeira": "06:59",
+       "ultima": "22:40"
+      }
+     ]
+    },
+    {
+     "sentido": "Shopping Catuaí",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 1,
+       "primeira": "08:14",
+       "ultima": "08:14"
+      }
+     ]
+    },
+    {
+     "sentido": "Terminal Shopping Catuaí",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 34,
+       "primeira": "06:44",
+       "ultima": "22:15"
+      },
+      {
+       "dias": "Sábado",
+       "partidas": 32,
+       "primeira": "06:39",
+       "ultima": "22:20"
+      }
+     ]
+    },
+    {
+     "sentido": "UEL",
+     "servicos": [
+      {
+       "dias": "Dias Úteis",
+       "partidas": 1,
+       "primeira": "07:49",
+       "ultima": "07:49"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

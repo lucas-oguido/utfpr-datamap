@@ -1,0 +1,1417 @@
+{
+ "data_coleta": "2026-11-25",
+ "fontes": [
+  "Chaves na Mão (anúncios de aluguel por bairro)",
+  "OLX (busca por kitnet e quarto em Londrina)"
+ ],
+ "bairros_pesquisados": [
+  "Jardim Morumbi",
+  "Acquaville",
+  "Parque Tauá",
+  "Cidade Industrial 2",
+  "Jardim Pioneiros",
+  "Jardim Montecatini",
+  "Gleba Lindóia",
+  "Antares"
+ ],
+ "total": 133,
+ "descartados": {
+  "comercial": 55,
+  "venda": 17,
+  "duplicado": 5
+ },
+ "tipos": [
+  {
+   "id": "kitnet",
+   "nome": "Kitnet / 1 quarto",
+   "n": 5,
+   "media": 1190,
+   "mediana": 1200.0,
+   "min": 1050,
+   "max": 1400.0,
+   "cond_media": 208,
+   "n_cond": 4,
+   "m2_media": 29.0,
+   "aluguel_m2_mediana": 40.0
+  },
+  {
+   "id": "ap2",
+   "nome": "Apartamento 2 quartos",
+   "n": 70,
+   "media": 1557,
+   "mediana": 1500.0,
+   "min": 890.0,
+   "max": 2800.0,
+   "cond_media": 404,
+   "n_cond": 55,
+   "m2_media": 47.9,
+   "aluguel_m2_mediana": 31.4
+  },
+  {
+   "id": "ap3",
+   "nome": "Apartamento 3 quartos ou mais",
+   "n": 10,
+   "media": 2597,
+   "mediana": 2285.0,
+   "min": 1200.0,
+   "max": 6200.0,
+   "cond_media": 558,
+   "n_cond": 9,
+   "m2_media": 92.5,
+   "aluguel_m2_mediana": 27.0
+  },
+  {
+   "id": "casa",
+   "nome": "Casa",
+   "n": 27,
+   "media": 2957,
+   "mediana": 2700.0,
+   "min": 1100.0,
+   "max": 5500.0,
+   "cond_media": 533,
+   "n_cond": 3,
+   "m2_media": 127.3,
+   "aluguel_m2_mediana": 24.4
+  },
+  {
+   "id": "casacond",
+   "nome": "Casa em condomínio",
+   "n": 21,
+   "media": 6989,
+   "mediana": 7500.0,
+   "min": 1900.0,
+   "max": 10000.0,
+   "cond_media": 570,
+   "n_cond": 18,
+   "m2_media": 189.6,
+   "aluguel_m2_mediana": 34.5
+  }
+ ],
+ "faixas": [
+  {
+   "nome": "Até R$ 1.000",
+   "total": 7,
+   "kitnet": 0,
+   "ap2": 7,
+   "ap3": 0,
+   "casa": 0,
+   "casacond": 0
+  },
+  {
+   "nome": "R$ 1.001 a 1.500",
+   "total": 37,
+   "kitnet": 5,
+   "ap2": 29,
+   "ap3": 1,
+   "casa": 2,
+   "casacond": 0
+  },
+  {
+   "nome": "R$ 1.501 a 2.000",
+   "total": 35,
+   "kitnet": 0,
+   "ap2": 25,
+   "ap3": 3,
+   "casa": 6,
+   "casacond": 1
+  },
+  {
+   "nome": "R$ 2.001 a 3.000",
+   "total": 22,
+   "kitnet": 0,
+   "ap2": 9,
+   "ap3": 4,
+   "casa": 8,
+   "casacond": 1
+  },
+  {
+   "nome": "Acima de R$ 3.000",
+   "total": 32,
+   "kitnet": 0,
+   "ap2": 0,
+   "ap3": 2,
+   "casa": 11,
+   "casacond": 19
+  }
+ ],
+ "ap2_por_bairro": [
+  {
+   "bairro": "Acquaville",
+   "n": 32,
+   "mediana": 1450
+  },
+  {
+   "bairro": "Cidade Industrial 2",
+   "n": 17,
+   "mediana": 1300
+  },
+  {
+   "bairro": "Jardim Montecatini",
+   "n": 3,
+   "mediana": 1000
+  },
+  {
+   "bairro": "Jardim Morumbi",
+   "n": 15,
+   "mediana": 1900
+  }
+ ],
+ "anuncios": [
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap3",
+   "m2": 64.0,
+   "quartos": 3,
+   "aluguel": 2500.0,
+   "cond": 420.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "casacond",
+   "m2": 250.0,
+   "quartos": 3,
+   "aluguel": 8500.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap2",
+   "m2": 64.0,
+   "quartos": 2,
+   "aluguel": 2250.0,
+   "cond": 430.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap2",
+   "m2": 47.0,
+   "quartos": 2,
+   "aluguel": 1900.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "casa",
+   "m2": 60.0,
+   "quartos": 1,
+   "aluguel": 1200.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap3",
+   "m2": 62.0,
+   "quartos": 3,
+   "aluguel": 2370.0,
+   "cond": 470.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap2",
+   "m2": 64.0,
+   "quartos": 2,
+   "aluguel": 2400.0,
+   "cond": 420.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap2",
+   "m2": 53.0,
+   "quartos": 2,
+   "aluguel": 1900.0,
+   "cond": 349.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap2",
+   "m2": 51.0,
+   "quartos": 2,
+   "aluguel": 1850.0,
+   "cond": 360.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "casa",
+   "m2": 100.0,
+   "quartos": 3,
+   "aluguel": 2000.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap2",
+   "m2": 50.0,
+   "quartos": 2,
+   "aluguel": 2000.0,
+   "cond": 450.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "casacond",
+   "m2": 234.0,
+   "quartos": 3,
+   "aluguel": 9200.0,
+   "cond": 620.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap2",
+   "m2": 53.0,
+   "quartos": 2,
+   "aluguel": 2200.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap3",
+   "m2": 82.0,
+   "quartos": 3,
+   "aluguel": 1900.0,
+   "cond": 470.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap2",
+   "m2": 46.8,
+   "quartos": 2,
+   "aluguel": 1750.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "casacond",
+   "m2": 234.0,
+   "quartos": 3,
+   "aluguel": 8500.0,
+   "cond": 500.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap2",
+   "m2": 56.0,
+   "quartos": 2,
+   "aluguel": 1400.0,
+   "cond": 350.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "casa",
+   "m2": 56.0,
+   "quartos": 3,
+   "aluguel": 1600.0,
+   "cond": 300.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap3",
+   "m2": 98.0,
+   "quartos": 3,
+   "aluguel": 2000.0,
+   "cond": 500.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap2",
+   "m2": 41.0,
+   "quartos": 2,
+   "aluguel": 1000.0,
+   "cond": 540.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap2",
+   "m2": 47.0,
+   "quartos": 2,
+   "aluguel": 2400.0,
+   "cond": 350.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap2",
+   "m2": 50.0,
+   "quartos": 2,
+   "aluguel": 1350.0,
+   "cond": 227.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap2",
+   "m2": 64.0,
+   "quartos": 2,
+   "aluguel": 2300.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap3",
+   "m2": 83.0,
+   "quartos": 3,
+   "aluguel": 1900.0,
+   "cond": 800.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap2",
+   "m2": 50.0,
+   "quartos": 2,
+   "aluguel": 1800.0,
+   "cond": 460.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "casacond",
+   "m2": 70.0,
+   "quartos": 3,
+   "aluguel": 1900.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap3",
+   "m2": 110.0,
+   "quartos": 3,
+   "aluguel": 3100.0,
+   "cond": 500.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "ap2",
+   "m2": 64.0,
+   "quartos": 2,
+   "aluguel": 2800.0,
+   "cond": 450.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Morumbi",
+   "tipo": "casa",
+   "m2": 90.0,
+   "quartos": 3,
+   "aluguel": 2700.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 41.0,
+   "quartos": 2,
+   "aluguel": 1530.0,
+   "cond": 480.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 47.0,
+   "quartos": 2,
+   "aluguel": 2050.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 55.0,
+   "quartos": 2,
+   "aluguel": 2340.0,
+   "cond": 400.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 41.0,
+   "quartos": 2,
+   "aluguel": 1100.0,
+   "cond": 400.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 65.0,
+   "quartos": 2,
+   "aluguel": 1600.0,
+   "cond": 400.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 45.0,
+   "quartos": 2,
+   "aluguel": 1000.0,
+   "cond": 600.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 47.0,
+   "quartos": 2,
+   "aluguel": 1100.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 47.0,
+   "quartos": 2,
+   "aluguel": 1350.0,
+   "cond": 450.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 43.0,
+   "quartos": 2,
+   "aluguel": 1550.0,
+   "cond": 450.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 58.0,
+   "quartos": 2,
+   "aluguel": 1800.0,
+   "cond": 400.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 42.0,
+   "quartos": 2,
+   "aluguel": 1250.0,
+   "cond": 400.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 41.0,
+   "quartos": 2,
+   "aluguel": 1250.0,
+   "cond": 450.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 45.0,
+   "quartos": 2,
+   "aluguel": 1600.0,
+   "cond": 500.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 45.0,
+   "quartos": 2,
+   "aluguel": 1200.0,
+   "cond": 450.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 47.0,
+   "quartos": 2,
+   "aluguel": 1450.0,
+   "cond": 350.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 43.0,
+   "quartos": 2,
+   "aluguel": 1600.0,
+   "cond": 330.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 47.0,
+   "quartos": 2,
+   "aluguel": 1870.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 43.0,
+   "quartos": 2,
+   "aluguel": 1850.0,
+   "cond": 400.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 41.0,
+   "quartos": 2,
+   "aluguel": 1200.0,
+   "cond": 380.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 44.0,
+   "quartos": 2,
+   "aluguel": 950.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 65.0,
+   "quartos": 2,
+   "aluguel": 1450.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 45.0,
+   "quartos": 2,
+   "aluguel": 890.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 47.0,
+   "quartos": 2,
+   "aluguel": 1400.0,
+   "cond": 289.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 45.0,
+   "quartos": 2,
+   "aluguel": 1350.0,
+   "cond": 350.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 48.0,
+   "quartos": 2,
+   "aluguel": 1300.0,
+   "cond": 350.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 46.0,
+   "quartos": 2,
+   "aluguel": 1650.0,
+   "cond": 400.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 65.0,
+   "quartos": 2,
+   "aluguel": 1850.0,
+   "cond": 350.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 45.0,
+   "quartos": 2,
+   "aluguel": 1100.0,
+   "cond": 475.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 45.0,
+   "quartos": 2,
+   "aluguel": 1290.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 47.0,
+   "quartos": 2,
+   "aluguel": 1500.0,
+   "cond": 500.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 46.0,
+   "quartos": 2,
+   "aluguel": 1800.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "kitnet",
+   "m2": 30.0,
+   "quartos": 1,
+   "aluguel": 1200.0,
+   "cond": 150.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "casa",
+   "m2": 110.0,
+   "quartos": 3,
+   "aluguel": 2900.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "ap2",
+   "m2": 47.0,
+   "quartos": 2,
+   "aluguel": 2220.0,
+   "cond": 420.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Acquaville",
+   "tipo": "casacond",
+   "m2": 180.0,
+   "quartos": 3,
+   "aluguel": 5900.0,
+   "cond": 600.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casacond",
+   "m2": 180.0,
+   "quartos": 3,
+   "aluguel": 6320.0,
+   "cond": 500.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casacond",
+   "m2": 180.0,
+   "quartos": 3,
+   "aluguel": 5900.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casacond",
+   "m2": 260.0,
+   "quartos": 2,
+   "aluguel": 6700.0,
+   "cond": 750.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casacond",
+   "m2": 180.0,
+   "quartos": 2,
+   "aluguel": 6200.0,
+   "cond": 570.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casacond",
+   "m2": 235.0,
+   "quartos": 3,
+   "aluguel": 8000.0,
+   "cond": 805.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casacond",
+   "m2": 235.0,
+   "quartos": 3,
+   "aluguel": 8100.0,
+   "cond": 700.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casacond",
+   "m2": 186.0,
+   "quartos": 3,
+   "aluguel": 9000.0,
+   "cond": 350.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casacond",
+   "m2": 230.0,
+   "quartos": 3,
+   "aluguel": 10000.0,
+   "cond": 500.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casacond",
+   "m2": 143.0,
+   "quartos": 3,
+   "aluguel": 7500.0,
+   "cond": 643.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casacond",
+   "m2": 258.0,
+   "quartos": 3,
+   "aluguel": 8500.0,
+   "cond": 500.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casacond",
+   "m2": 257.0,
+   "quartos": 3,
+   "aluguel": 7700.0,
+   "cond": 640.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casacond",
+   "m2": 180.0,
+   "quartos": 3,
+   "aluguel": 6400.0,
+   "cond": 571.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casa",
+   "m2": 75.0,
+   "quartos": 3,
+   "aluguel": 1900.0,
+   "cond": 350.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casa",
+   "m2": 190.0,
+   "quartos": 3,
+   "aluguel": 5500.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casa",
+   "m2": 230.0,
+   "quartos": 3,
+   "aluguel": 2500.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casa",
+   "m2": 80.0,
+   "quartos": 3,
+   "aluguel": 2700.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "ap3",
+   "m2": 64.0,
+   "quartos": 3,
+   "aluguel": 1200.0,
+   "cond": 400.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casa",
+   "m2": 147.0,
+   "quartos": 4,
+   "aluguel": 3700.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casa",
+   "m2": 146.0,
+   "quartos": 4,
+   "aluguel": 3700.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casa",
+   "m2": 54.0,
+   "quartos": 2,
+   "aluguel": 1750.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "ap3",
+   "m2": 211.0,
+   "quartos": 3,
+   "aluguel": 6200.0,
+   "cond": 960.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casa",
+   "m2": 275.0,
+   "quartos": 3,
+   "aluguel": 4900.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "ap2",
+   "m2": 48.0,
+   "quartos": 2,
+   "aluguel": 1800.0,
+   "cond": 532.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "ap3",
+   "m2": 85.0,
+   "quartos": 3,
+   "aluguel": 2200.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casa",
+   "m2": 250.0,
+   "quartos": 4,
+   "aluguel": 5500.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "ap3",
+   "m2": 66.0,
+   "quartos": 3,
+   "aluguel": 2600.0,
+   "cond": 500.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Parque Tauá",
+   "tipo": "casa",
+   "m2": 170.0,
+   "quartos": 4,
+   "aluguel": 3100.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "ap2",
+   "m2": 42.0,
+   "quartos": 2,
+   "aluguel": 1100.0,
+   "cond": 500.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "ap2",
+   "m2": 59.0,
+   "quartos": 2,
+   "aluguel": 1100.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "ap2",
+   "m2": 50.0,
+   "quartos": 2,
+   "aluguel": 1300.0,
+   "cond": 300.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "ap2",
+   "m2": 44.0,
+   "quartos": 2,
+   "aluguel": 1550.0,
+   "cond": 320.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "ap2",
+   "m2": 47.0,
+   "quartos": 2,
+   "aluguel": 1900.0,
+   "cond": 400.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "ap2",
+   "m2": 45.0,
+   "quartos": 2,
+   "aluguel": 1450.0,
+   "cond": 410.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "ap2",
+   "m2": 45.0,
+   "quartos": 2,
+   "aluguel": 1000.0,
+   "cond": 420.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "ap2",
+   "m2": 44.0,
+   "quartos": 2,
+   "aluguel": 1350.0,
+   "cond": 400.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "ap2",
+   "m2": 41.0,
+   "quartos": 2,
+   "aluguel": 1300.0,
+   "cond": 245.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "ap2",
+   "m2": 45.0,
+   "quartos": 2,
+   "aluguel": 1600.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "ap2",
+   "m2": 51.0,
+   "quartos": 2,
+   "aluguel": 1500.0,
+   "cond": 495.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "ap2",
+   "m2": 45.0,
+   "quartos": 2,
+   "aluguel": 1300.0,
+   "cond": 410.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "ap2",
+   "m2": 17.0,
+   "quartos": 2,
+   "aluguel": 2000.0,
+   "cond": 400.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "ap2",
+   "m2": 47.0,
+   "quartos": 2,
+   "aluguel": 1200.0,
+   "cond": 257.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "ap2",
+   "m2": 47.0,
+   "quartos": 2,
+   "aluguel": 1500.0,
+   "cond": 517.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "ap2",
+   "m2": 48.0,
+   "quartos": 2,
+   "aluguel": 1200.0,
+   "cond": 278.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "ap2",
+   "m2": 46.0,
+   "quartos": 2,
+   "aluguel": 1200.0,
+   "cond": 265.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Pioneiros",
+   "tipo": "casacond",
+   "m2": 120.0,
+   "quartos": 3,
+   "aluguel": 6500.0,
+   "cond": 573.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Pioneiros",
+   "tipo": "ap2",
+   "m2": 45.0,
+   "quartos": 2,
+   "aluguel": 1575.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Pioneiros",
+   "tipo": "casa",
+   "m2": 129.0,
+   "quartos": 3,
+   "aluguel": 2800.0,
+   "cond": 950.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Pioneiros",
+   "tipo": "casa",
+   "m2": 100.0,
+   "quartos": 3,
+   "aluguel": 2700.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Pioneiros",
+   "tipo": "casa",
+   "m2": 90.0,
+   "quartos": 3,
+   "aluguel": 3500.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Montecatini",
+   "tipo": "casacond",
+   "m2": 144.0,
+   "quartos": 3,
+   "aluguel": 6200.0,
+   "cond": 514.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Montecatini",
+   "tipo": "kitnet",
+   "m2": 35.0,
+   "quartos": 1,
+   "aluguel": 1400.0,
+   "cond": 330.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Montecatini",
+   "tipo": "casa",
+   "m2": 100.0,
+   "quartos": 3,
+   "aluguel": 2100.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Montecatini",
+   "tipo": "casa",
+   "m2": 110.0,
+   "quartos": 2,
+   "aluguel": 1900.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Montecatini",
+   "tipo": "ap2",
+   "m2": 48.0,
+   "quartos": 2,
+   "aluguel": 1750.0,
+   "cond": 450.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Montecatini",
+   "tipo": "casa",
+   "m2": 120.0,
+   "quartos": 3,
+   "aluguel": 2600.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Montecatini",
+   "tipo": "casa",
+   "m2": 220.0,
+   "quartos": 3,
+   "aluguel": 3500.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Montecatini",
+   "tipo": "ap2",
+   "m2": 36.0,
+   "quartos": 2,
+   "aluguel": 1000.0,
+   "cond": 360.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Montecatini",
+   "tipo": "ap2",
+   "m2": 45.0,
+   "quartos": 2,
+   "aluguel": 900.0,
+   "cond": 350.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Montecatini",
+   "tipo": "casa",
+   "m2": 90.0,
+   "quartos": 3,
+   "aluguel": 3800.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Montecatini",
+   "tipo": "casa",
+   "m2": 200.0,
+   "quartos": 3,
+   "aluguel": 4800.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Jardim Montecatini",
+   "tipo": "casacond",
+   "m2": 82.0,
+   "quartos": 3,
+   "aluguel": 2050.0,
+   "cond": 325.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Gleba Lindóia",
+   "tipo": "ap2",
+   "m2": 47.0,
+   "quartos": 2,
+   "aluguel": 1650.0,
+   "cond": 525.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Gleba Lindóia",
+   "tipo": "casacond",
+   "m2": 143.0,
+   "quartos": 3,
+   "aluguel": 7700.0,
+   "cond": 600.0
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Gleba Lindóia",
+   "tipo": "casa",
+   "m2": 80.0,
+   "quartos": 3,
+   "aluguel": 1900.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Gleba Lindóia",
+   "tipo": "casa",
+   "m2": 120.0,
+   "quartos": 3,
+   "aluguel": 3500.0,
+   "cond": null
+  },
+  {
+   "fonte": "Chaves na Mão",
+   "bairro": "Gleba Lindóia",
+   "tipo": "casa",
+   "m2": 45.0,
+   "quartos": 2,
+   "aluguel": 1100.0,
+   "cond": null
+  },
+  {
+   "fonte": "OLX",
+   "bairro": "Antares",
+   "tipo": "kitnet",
+   "m2": 25,
+   "quartos": 1,
+   "aluguel": 1250,
+   "cond": null
+  },
+  {
+   "fonte": "OLX",
+   "bairro": "Antares",
+   "tipo": "kitnet",
+   "m2": 25,
+   "quartos": 1,
+   "aluguel": 1050,
+   "cond": 200
+  },
+  {
+   "fonte": "OLX",
+   "bairro": "Cidade Industrial 2",
+   "tipo": "kitnet",
+   "m2": 30,
+   "quartos": 1,
+   "aluguel": 1050,
+   "cond": 150
+  }
+ ],
+ "endereco": "Os anúncios não trazem endereço exato: os portais mostram só o bairro. No mapa, cada bairro aparece num ponto aproximado (centro do bairro), consultado no OpenStreetMap e no Google Maps em 25/11/2026.",
+ "bairros_coord": {
+  "Acquaville": {
+   "coord": [
+    -51.1079,
+    -23.3065
+   ],
+   "fonte": "Google Maps (centro da busca pelo bairro)"
+  },
+  "Jardim Morumbi": {
+   "coord": [
+    -51.11928,
+    -23.30894
+   ],
+   "fonte": "OpenStreetMap"
+  },
+  "Parque Tauá": {
+   "coord": [
+    -51.1033,
+    -23.31788
+   ],
+   "fonte": "OpenStreetMap"
+  },
+  "Cidade Industrial 2": {
+   "coord": [
+    -51.10901,
+    -23.29868
+   ],
+   "fonte": "OpenStreetMap"
+  },
+  "Jardim Montecatini": {
+   "coord": [
+    -51.11291,
+    -23.29614
+   ],
+   "fonte": "OpenStreetMap"
+  },
+  "Jardim Pioneiros": {
+   "coord": [
+    -51.11086,
+    -23.30405
+   ],
+   "fonte": "Google Maps (o Google chama o bairro de Pioneiros)"
+  },
+  "Gleba Lindóia": {
+   "coord": [
+    -51.10955,
+    -23.29151
+   ],
+   "fonte": "Google Maps"
+  },
+  "Antares": {
+   "coord": [
+    -51.12441,
+    -23.31648
+   ],
+   "fonte": "OpenStreetMap"
+  }
+ }
+}

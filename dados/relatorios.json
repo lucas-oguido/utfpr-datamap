@@ -1,0 +1,1167 @@
+{
+ "data_coleta": "2026-11-25",
+ "versao": 2,
+ "titulo": "Relatórios: Londrina e a Região Leste",
+ "secoes": [
+  {
+   "id": "demografia",
+   "titulo": "Demografia",
+   "icone": "pessoas",
+   "ano": "2022",
+   "pergunta": "Quem mora em Londrina?",
+   "resumo": "Londrina tem 556 mil moradores e cresceu devagar na última década: +9,7% de 2010 a 2022. A cidade está envelhecendo, mas a faixa de 20 a 29 anos, idade da maioria dos universitários, ainda soma 15,5% dos moradores.",
+   "kpis": [
+    {
+     "valor": "555.965",
+     "rotulo": "moradores no Censo 2022",
+     "comp": "estimativa para 2026: 584.465"
+    },
+    {
+     "valor": "+9,7%",
+     "rotulo": "de crescimento de 2010 a 2022",
+     "comp": "eram 506.701 em 2010"
+    },
+    {
+     "valor": "36 anos",
+     "rotulo": "idade mediana",
+     "comp": "Paraná: 35 anos"
+    },
+    {
+     "valor": "99.983",
+     "rotulo": "moradores na Região Leste, onde fica o campus",
+     "comp": "19% da população da área urbana"
+    }
+   ],
+   "graficos": [
+    {
+     "tipo": "colunas",
+     "titulo": "População de Londrina nos censos",
+     "como_ler": "Cada coluna é um censo do IBGE. A última é a estimativa do IBGE para 2026.",
+     "rotulos": [
+      "1970",
+      "1980",
+      "1991",
+      "2000",
+      "2010",
+      "2022",
+      "2026*"
+     ],
+     "valores": [
+      228101,
+      301696,
+      390100,
+      447065,
+      506701,
+      555965,
+      584465
+     ],
+     "projecao": [
+      6
+     ],
+     "formato": "mil",
+     "nota": "* estimativa, não é censo."
+    },
+    {
+     "tipo": "piramide",
+     "titulo": "Pirâmide etária de Londrina (2022)",
+     "como_ler": "Homens à esquerda, mulheres à direita; cada barra é uma faixa de 5 anos. A faixa marcada (20 a 29 anos) é a idade típica de quem está na faculdade.",
+     "faixas": [
+      "0 a 4",
+      "5 a 9",
+      "10 a 14",
+      "15 a 19",
+      "20 a 24",
+      "25 a 29",
+      "30 a 34",
+      "35 a 39",
+      "40 a 44",
+      "45 a 49",
+      "50 a 54",
+      "55 a 59",
+      "60 a 64",
+      "65 a 69",
+      "70 a 74",
+      "75 a 79",
+      "80 ou mais"
+     ],
+     "homens": [
+      15358,
+      17173,
+      17046,
+      17839,
+      20808,
+      21763,
+      20894,
+      20037,
+      20605,
+      17164,
+      16714,
+      15808,
+      13023,
+      10790,
+      7951,
+      5351,
+      5812
+     ],
+     "mulheres": [
+      14836,
+      16586,
+      16015,
+      17538,
+      21204,
+      22433,
+      21679,
+      21647,
+      22703,
+      19426,
+      19559,
+      19182,
+      16668,
+      14288,
+      10929,
+      7704,
+      9432
+     ],
+     "destaque": [
+      "20 a 24",
+      "25 a 29"
+     ]
+    },
+    {
+     "tipo": "barras",
+     "titulo": "Moradores por região da área urbana (2022)",
+     "como_ler": "A Região Leste, onde fica a UTFPR, está destacada.",
+     "rotulos": [
+      "Norte",
+      "Oeste",
+      "Leste",
+      "Sul",
+      "Centro"
+     ],
+     "valores": [
+      142611,
+      112072,
+      99983,
+      92952,
+      74873
+     ],
+     "destaque": [
+      "Leste"
+     ],
+     "formato": "int"
+    }
+   ],
+   "entenda": [
+    [
+     "Idade mediana",
+     "A idade que divide a população ao meio: metade é mais nova, metade é mais velha."
+    ],
+    [
+     "Índice de envelhecimento",
+     "Idosos (65 anos ou mais) para cada 100 jovens (até 14 anos). Em Londrina é 74,5; no Paraná, 59,2."
+    ],
+    [
+     "Densidade",
+     "336 moradores por km², contando também a área rural do município."
+    ]
+   ],
+   "fontes": [
+    {
+     "nome": "IBGE/SIDRA, tabela 9514",
+     "url": "https://sidra.ibge.gov.br/tabela/9514"
+    },
+    {
+     "nome": "IBGE/SIDRA, tabela 200",
+     "url": "https://sidra.ibge.gov.br/tabela/200"
+    },
+    {
+     "nome": "IBGE/SIDRA, tabela 9515",
+     "url": "https://sidra.ibge.gov.br/tabela/9515"
+    },
+    {
+     "nome": "IBGE Cidades",
+     "url": "https://cidades.ibge.gov.br/brasil/pr/londrina/panorama"
+    },
+    {
+     "nome": "Caderno Censitário 2022 (Prefeitura)",
+     "url": "https://repositorio.londrina.pr.gov.br/index.php/menu-planejamento/72601-caderno-censitario-do-perfil-de-londrina-ano-base-2022/file"
+    }
+   ]
+  },
+  {
+   "id": "renda",
+   "titulo": "Renda",
+   "icone": "dinheiro",
+   "ano": "2022",
+   "pergunta": "Quanto ganham os moradores?",
+   "resumo": "A renda por pessoa em Londrina é maior que a do Paraná e a do Brasil. Mas a média é puxada por quem ganha muito: metade dos moradores vive com até R$ 1.500 por mês, e 4 em cada 10 com até um salário mínimo por pessoa da casa.",
+   "kpis": [
+    {
+     "valor": "R$ 2.333",
+     "rotulo": "renda média por morador, por mês",
+     "comp": "Paraná: R$ 1.965 · Brasil: R$ 1.638"
+    },
+    {
+     "valor": "R$ 1.500",
+     "rotulo": "renda mediana por morador",
+     "comp": "Paraná: R$ 1.275 · Brasil: R$ 1.000"
+    },
+    {
+     "valor": "R$ 50.362",
+     "rotulo": "PIB por habitante (2023)",
+     "comp": "tudo o que a cidade produz, dividido pelos moradores"
+    },
+    {
+     "valor": "2,6 SM",
+     "rotulo": "salário médio no emprego formal (2023)",
+     "comp": "SM = salário mínimo"
+    }
+   ],
+   "graficos": [
+    {
+     "tipo": "grupos",
+     "titulo": "Renda por morador: média e mediana (2022)",
+     "como_ler": "Compare as barras de cada grupo. A distância entre média e mediana mostra a desigualdade: quanto maior, mais a média é puxada pelos mais ricos.",
+     "series": [
+      "Londrina",
+      "Paraná",
+      "Brasil"
+     ],
+     "rotulos": [
+      "Média",
+      "Mediana"
+     ],
+     "valores": [
+      [
+       2332.51,
+       1965.12,
+       1638.06
+      ],
+      [
+       1500,
+       1274.67,
+       1000
+      ]
+     ],
+     "formato": "brl"
+    },
+    {
+     "tipo": "grupos",
+     "titulo": "Moradores por faixa de renda por pessoa (2022)",
+     "como_ler": "Renda da casa dividida pelo número de moradores. Londrina tem menos gente nas faixas mais baixas e mais nas faixas acima de R$ 2.424.",
+     "series": [
+      "Londrina",
+      "Paraná",
+      "Brasil"
+     ],
+     "rotulos": [
+      "Sem rendimento",
+      "Até R$ 606 (½ SM)",
+      "R$ 606 a 1.212",
+      "R$ 1.212 a 2.424",
+      "R$ 2.424 a 3.636",
+      "R$ 3.636 a 6.060",
+      "Mais de R$ 6.060"
+     ],
+     "valores": [
+      [
+       2.3,
+       2.0,
+       2.9
+      ],
+      [
+       13.1,
+       15.8,
+       28.9
+      ],
+      [
+       26.0,
+       29.5,
+       29.2
+      ],
+      [
+       30.2,
+       31.4,
+       22.9
+      ],
+      [
+       12.5,
+       10.3,
+       7.4
+      ],
+      [
+       9.0,
+       6.7,
+       5.0
+      ],
+      [
+       6.8,
+       4.3,
+       3.7
+      ]
+     ],
+     "formato": "pct"
+    }
+   ],
+   "entenda": [
+    [
+     "Média x mediana",
+     "A média soma tudo e divide pelo número de pessoas; poucos salários altos a puxam para cima. A mediana é o valor do meio: metade ganha menos, metade ganha mais."
+    ],
+    [
+     "Renda per capita",
+     "Toda a renda da casa dividida pelo número de moradores, inclusive crianças."
+    ],
+    [
+     "Salário mínimo",
+     "Em 2022, ano do Censo, era R$ 1.212."
+    ]
+   ],
+   "fontes": [
+    {
+     "nome": "IBGE/SIDRA, tabela 10295",
+     "url": "https://sidra.ibge.gov.br/tabela/10295"
+    },
+    {
+     "nome": "IBGE/SIDRA, tabela 10296",
+     "url": "https://sidra.ibge.gov.br/tabela/10296"
+    },
+    {
+     "nome": "IBGE Cidades",
+     "url": "https://cidades.ibge.gov.br/brasil/pr/londrina/panorama"
+    }
+   ]
+  },
+  {
+   "id": "educacao",
+   "titulo": "Educação",
+   "icone": "livro",
+   "ano": "2022–2025",
+   "pergunta": "Como estão o estudo e as escolas?",
+   "resumo": "Londrina é uma cidade universitária: 3 em cada 10 adultos têm diploma de faculdade, bem acima do Brasil (menos de 2 em 10). Quase todas as crianças de 6 a 14 anos estão na escola, e a rede pública tirou 7,0 no IDEB dos anos iniciais.",
+   "kpis": [
+    {
+     "valor": "30,2%",
+     "rotulo": "dos adultos (25 anos ou mais) com ensino superior",
+     "comp": "Paraná: 20,7% · Brasil: 18,4%"
+    },
+    {
+     "valor": "97,2%",
+     "rotulo": "das pessoas de 15 anos ou mais sabem ler e escrever",
+     "comp": "Paraná: 95,7% · Brasil: 93,0%"
+    },
+    {
+     "valor": "98,5%",
+     "rotulo": "das crianças de 6 a 14 anos na escola",
+     "comp": "2022"
+    },
+    {
+     "valor": "7,0",
+     "rotulo": "IDEB dos anos iniciais (rede pública)",
+     "comp": "anos finais: 5,8"
+    }
+   ],
+   "graficos": [
+    {
+     "tipo": "pilha",
+     "titulo": "Até onde os adultos estudaram (25 anos ou mais, 2022)",
+     "como_ler": "Cada barra soma 100%. O trecho mais escuro é quem terminou a faculdade.",
+     "series": [
+      "Sem instrução ou fundamental incompleto",
+      "Fundamental completo",
+      "Médio completo",
+      "Superior completo"
+     ],
+     "rotulos": [
+      "Londrina",
+      "Paraná",
+      "Brasil"
+     ],
+     "valores": [
+      [
+       26.24,
+       13.76,
+       29.79,
+       30.21
+      ],
+      [
+       33.95,
+       14.13,
+       31.18,
+       20.74
+      ],
+      [
+       35.24,
+       14.02,
+       32.34,
+       18.39
+      ]
+     ],
+     "formato": "pct",
+     "sequencial": true
+    },
+    {
+     "tipo": "mapa",
+     "fonte": "educacao",
+     "titulo": "Escolas e faculdades perto do campus",
+     "como_ler": "Locais de educação do mapa (escolas, colégios, cursos e faculdades) por distância da UTFPR."
+    }
+   ],
+   "entenda": [
+    [
+     "IDEB",
+     "Nota de 0 a 10 do Ministério da Educação que junta aprovação dos alunos e desempenho em provas."
+    ],
+    [
+     "Médio completo",
+     "Inclui quem terminou o ensino médio e quem começou a faculdade, mas não terminou."
+    ]
+   ],
+   "fontes": [
+    {
+     "nome": "IBGE/SIDRA, tabela 10141",
+     "url": "https://sidra.ibge.gov.br/tabela/10141"
+    },
+    {
+     "nome": "IBGE/SIDRA, tabela 9543",
+     "url": "https://sidra.ibge.gov.br/tabela/9543"
+    },
+    {
+     "nome": "IBGE Cidades",
+     "url": "https://cidades.ibge.gov.br/brasil/pr/londrina/panorama"
+    }
+   ]
+  },
+  {
+   "id": "emprego",
+   "titulo": "Emprego",
+   "icone": "maleta",
+   "ano": "2022–2025",
+   "pergunta": "Tem trabalho na cidade?",
+   "resumo": "Pouca gente procura emprego sem encontrar: 3,7% em 2022, bem abaixo do Brasil (5,7%). O comércio é o setor que mais emprega, com 1 em cada 4 vagas, e em 2025 a cidade abriu 6,5 mil empregos com carteira assinada.",
+   "kpis": [
+    {
+     "valor": "3,7%",
+     "rotulo": "taxa de desocupação (2022)",
+     "comp": "Paraná: 3,5% · Brasil: 5,7%"
+    },
+    {
+     "valor": "281.825",
+     "rotulo": "pessoas trabalhando (2022)",
+     "comp": "61% das pessoas com 14 anos ou mais"
+    },
+    {
+     "valor": "+6.528",
+     "rotulo": "empregos formais criados em 2025",
+     "comp": "alta de 3,78%; 2º maior saldo do Paraná"
+    },
+    {
+     "valor": "250.404",
+     "rotulo": "pessoas ocupadas em empresas e órgãos (2024)",
+     "comp": "Cadastro Central de Empresas"
+    }
+   ],
+   "graficos": [
+    {
+     "tipo": "barras",
+     "titulo": "Onde as pessoas trabalham: pessoal ocupado por setor (2024)",
+     "como_ler": "Empregados e donos em empresas e órgãos públicos. Não inclui quem trabalha por conta própria sem CNPJ.",
+     "rotulos": [
+      "Comércio e reparação de veículos",
+      "Serviços administrativos",
+      "Indústria",
+      "Saúde e serviços sociais",
+      "Educação",
+      "Serviços profissionais e técnicos",
+      "Construção",
+      "Hotéis, bares e restaurantes",
+      "Transporte e correio",
+      "Informação e comunicação",
+      "Outros setores"
+     ],
+     "valores": [
+      61610,
+      28419,
+      23915,
+      21258,
+      19121,
+      14807,
+      14684,
+      13307,
+      10543,
+      10046,
+      32694
+     ],
+     "destaque": [
+      "Comércio e reparação de veículos"
+     ],
+     "formato": "int",
+     "total": 250404
+    },
+    {
+     "tipo": "grupos",
+     "titulo": "Taxa de desocupação (2022)",
+     "como_ler": "De cada 100 pessoas que trabalham ou procuram trabalho, quantas estavam procurando sem encontrar.",
+     "series": [
+      "Londrina",
+      "Paraná",
+      "Brasil"
+     ],
+     "rotulos": [
+      "Desocupação"
+     ],
+     "valores": [
+      [
+       3.7,
+       3.5,
+       5.7
+      ]
+     ],
+     "formato": "pct"
+    }
+   ],
+   "entenda": [
+    [
+     "Taxa de desocupação",
+     "Pessoas sem trabalho que procuraram emprego, divididas por todos que trabalham ou procuram (a força de trabalho)."
+    ],
+    [
+     "Emprego formal",
+     "Com carteira assinada. O saldo é contratações menos demissões no ano (Novo Caged)."
+    ],
+    [
+     "Três fontes",
+     "Censo (todos os trabalhadores, 2022), Cadastro Central de Empresas (empresas e órgãos, 2024) e Novo Caged (carteira assinada, 2025)."
+    ]
+   ],
+   "fontes": [
+    {
+     "nome": "IBGE/SIDRA, tabela 9517",
+     "url": "https://sidra.ibge.gov.br/tabela/9517"
+    },
+    {
+     "nome": "IBGE/SIDRA, tabela 9528",
+     "url": "https://sidra.ibge.gov.br/tabela/9528"
+    },
+    {
+     "nome": "Relatório de Gestão SMTER 2025 (Novo Caged)",
+     "url": "https://repositorio.londrina.pr.gov.br/index.php/menu-trabalho/73650-relatorio-de-gestao-smter/file"
+    }
+   ]
+  },
+  {
+   "id": "habitacao",
+   "titulo": "Habitação",
+   "icone": "casa",
+   "ano": "2022",
+   "link_moradia": true,
+   "pergunta": "Como são as moradias?",
+   "resumo": "Mais gente mora de aluguel em Londrina do que no resto do Paraná (27% contra 22%), o que combina com uma cidade de estudantes. Quase todas as casas recebem água encanada da rede e estão ligadas ao esgoto.",
+   "kpis": [
+    {
+     "valor": "27,5%",
+     "rotulo": "dos moradores vivem de aluguel",
+     "comp": "Paraná: 22,0% · Brasil: 20,9%"
+    },
+    {
+     "valor": "209.379",
+     "rotulo": "domicílios ocupados",
+     "comp": "2,64 moradores por domicílio"
+    },
+    {
+     "valor": "95,0%",
+     "rotulo": "dos domicílios com água da rede geral",
+     "comp": "Paraná: 88,8% · Brasil: 83,9%"
+    },
+    {
+     "valor": "92,8%",
+     "rotulo": "dos domicílios ligados à rede de esgoto",
+     "comp": "Paraná: 70,3% · Brasil: 64,7%"
+    }
+   ],
+   "graficos": [
+    {
+     "tipo": "pilha",
+     "titulo": "Moradores por condição do imóvel (2022)",
+     "como_ler": "Cada barra soma 100% dos moradores. Compare o trecho do aluguel.",
+     "series": [
+      "Próprio",
+      "Alugado",
+      "Cedido ou emprestado",
+      "Outra"
+     ],
+     "rotulos": [
+      "Londrina",
+      "Paraná",
+      "Brasil"
+     ],
+     "valores": [
+      [
+       65.78,
+       27.46,
+       5.53,
+       1.23
+      ],
+      [
+       70.84,
+       22.01,
+       6.32,
+       0.83
+      ],
+      [
+       72.7,
+       20.86,
+       5.62,
+       0.82
+      ]
+     ],
+     "formato": "pct"
+    },
+    {
+     "tipo": "grupos",
+     "titulo": "Água e esgoto pela rede pública (2022)",
+     "como_ler": "Percentual dos domicílios. Esgoto inclui fossa ligada à rede.",
+     "series": [
+      "Londrina",
+      "Paraná",
+      "Brasil"
+     ],
+     "rotulos": [
+      "Água da rede geral",
+      "Esgoto na rede"
+     ],
+     "valores": [
+      [
+       95.0,
+       88.8,
+       83.9
+      ],
+      [
+       92.8,
+       70.3,
+       64.7
+      ]
+     ],
+     "formato": "pct"
+    }
+   ],
+   "entenda": [
+    [
+     "Domicílio",
+     "Casa ou apartamento onde mora pelo menos uma pessoa."
+    ],
+    [
+     "Cedido",
+     "Moradia emprestada por parente, patrão ou outra pessoa, sem pagar aluguel."
+    ]
+   ],
+   "fontes": [
+    {
+     "nome": "IBGE/SIDRA, tabela 9938",
+     "url": "https://sidra.ibge.gov.br/tabela/9938"
+    },
+    {
+     "nome": "IBGE/SIDRA, tabela 9804",
+     "url": "https://sidra.ibge.gov.br/tabela/9804"
+    },
+    {
+     "nome": "IBGE/SIDRA, tabela 10105",
+     "url": "https://sidra.ibge.gov.br/tabela/10105"
+    },
+    {
+     "nome": "Caderno Censitário 2022, tabela 2.7",
+     "url": "https://repositorio.londrina.pr.gov.br/index.php/menu-planejamento/72329-2-7-caderno-censitario/file"
+    }
+   ]
+  },
+  {
+   "id": "custo",
+   "titulo": "Custo de vida",
+   "icone": "carrinho",
+   "ano": "2026",
+   "link_moradia": true,
+   "pergunta": "Quanto custa viver aqui?",
+   "resumo": "A cesta básica para um adulto custou R$ 734,81 em outubro de 2026, o maior valor do ano, segundo a pesquisa do NuPEA, da própria UTFPR Londrina. Somando aluguel de kitnet, comida e ônibus, um estudante gasta perto de R$ 2.210 por mês só com o básico.",
+   "kpis": [
+    {
+     "valor": "R$ 734,81",
+     "rotulo": "cesta básica para um adulto (out/2026)",
+     "comp": "alta de 2,53% no mês e de 15,5% desde janeiro"
+    },
+    {
+     "valor": "R$ 2.204,43",
+     "rotulo": "cesta para uma família de 2 adultos e 2 crianças",
+     "comp": "cálculo do projeto: 3 vezes a cesta de um adulto, como faz o NuPEA"
+    },
+    {
+     "valor": "R$ 561,46",
+     "rotulo": "a mesma cesta comprando sempre o item mais barato",
+     "comp": "economia de 23,6% (out/2026)"
+    },
+    {
+     "valor": "R$ 6,25",
+     "rotulo": "passagem de ônibus",
+     "comp": "ida e volta em 22 dias: R$ 275 por mês"
+    }
+   ],
+   "graficos": [
+    {
+     "tipo": "colunas",
+     "titulo": "Cesta básica para um adulto em Londrina (2026)",
+     "como_ler": "Valor médio em 11 supermercados no fim de cada mês. Fevereiro a abril não aparecem porque não achamos o valor exato publicado.",
+     "rotulos": [
+      "jan",
+      "mai",
+      "jun",
+      "jul",
+      "ago",
+      "set",
+      "out"
+     ],
+     "valores": [
+      636.1,
+      721.31,
+      731.47,
+      649.73,
+      674.59,
+      716.68,
+      734.81
+     ],
+     "formato": "brl"
+    },
+    {
+     "tipo": "barras",
+     "titulo": "Gasto básico de um estudante por mês",
+     "como_ler": "Soma de R$ 2.210. Aluguel = mediana das kitnets anunciadas perto do campus; ônibus = 44 passagens inteiras. Não inclui condomínio, energia, água, internet e gás.",
+     "rotulos": [
+      "Aluguel de kitnet",
+      "Cesta básica (1 adulto)",
+      "Ônibus (44 passagens)"
+     ],
+     "valores": [
+      1200.0,
+      734.81,
+      275.0
+     ],
+     "formato": "brl",
+     "destaque": [
+      "Aluguel de kitnet"
+     ]
+    }
+   ],
+   "falta": "O aluguel de kitnet vem de só 5 anúncios, então é uma indicação. Energia, água, gás e internet não entraram: não há pesquisa aberta e atual desses gastos em Londrina.",
+   "entenda": [
+    [
+     "Cesta básica",
+     "Os 13 alimentos definidos em lei (carne, leite, feijão, arroz, pão, café, tomate e outros) na quantidade que um adulto consome em um mês."
+    ],
+    [
+     "NuPEA",
+     "Núcleo de Pesquisas Econômicas Aplicadas da UTFPR Londrina. Pesquisa os preços da cesta em 11 supermercados da cidade todo mês."
+    ],
+    [
+     "Mediana",
+     "O valor do meio: metade dos anúncios custa menos e metade custa mais."
+    ]
+   ],
+   "fontes": [
+    {
+     "nome": "NuPEA/UTFPR: Inflação da Cesta Básica em Londrina",
+     "url": "https://www.nupea.org/infla%C3%A7%C3%A3o-da-cesta-b%C3%A1sica/infla%C3%A7%C3%A3o-da-cesta-b%C3%A1sica-em-londrina"
+    },
+    {
+     "nome": "Folha de Londrina: cesta de outubro de 2026",
+     "url": "https://www.folhadelondrina.com.br/economia/cesta-basica-sobe-253-em-outubro-e-atinge-maior-valor-no-ano-3329073e.html"
+    },
+    {
+     "nome": "Paiquerê FM: alta de 15,5% em 2026",
+     "url": "https://paiquerefm.com.br/cesta-basica-acumula-alta-de-155-em-londrina-e-pesa-no-orcamento-das-familias/"
+    },
+    {
+     "nome": "Tudo Ibiporã: cesta de setembro de 2026",
+     "url": "https://tudoibipora.com.br/cesta-basica-de-londrina-sobe-624-e-chega-a-r-71668/"
+    },
+    {
+     "nome": "Folha de Londrina: cesta de julho e de janeiro de 2026",
+     "url": "https://www.folhadelondrina.com.br/opiniao/alivio-para-as-compras-do-mes-3316433e.html"
+    },
+    {
+     "nome": "Folha de Londrina: cestas de maio e junho (página do NuPEA)",
+     "url": "https://www.folhadelondrina.com.br/tags/nupea"
+    },
+    {
+     "nome": "Diário do Transporte (tarifa)",
+     "url": "https://diariodotransporte.com.br/2026/01/18/valor-da-passagem-de-onibus-em-londrina-pr-sobe-para-r-625-a-partir-desta-segunda-feira-19/"
+    }
+   ]
+  },
+  {
+   "id": "seguranca",
+   "titulo": "Segurança",
+   "icone": "escudo",
+   "ano": "2018–2025",
+   "pergunta": "A cidade é segura?",
+   "resumo": "Os homicídios oscilaram entre 47 e 73 por ano de 2018 a 2023 e caíram em 2025: foram 14 no 1º semestre, contra 23 no mesmo período de 2024. O Paraná fechou 2025 com a menor taxa de homicídios da série histórica.",
+   "kpis": [
+    {
+     "valor": "73",
+     "rotulo": "homicídios dolosos em 2023",
+     "comp": "13,1 por 100 mil moradores (cálculo do projeto)"
+    },
+    {
+     "valor": "9,9",
+     "rotulo": "homicídios por 100 mil no Paraná em 2025",
+     "comp": "menor taxa da série da Sesp"
+    }
+   ],
+   "variacao": [
+    {
+     "rotulo": "Homicídios no 1º semestre",
+     "antes": [
+      "2024",
+      23
+     ],
+     "depois": [
+      "2025",
+      14
+     ]
+    },
+    {
+     "rotulo": "Feminicídios no ano",
+     "antes": [
+      "2024",
+      5
+     ],
+     "depois": [
+      "2025",
+      1
+     ]
+    },
+    {
+     "rotulo": "Roubos de janeiro a agosto",
+     "antes": [
+      "2022",
+      965
+     ],
+     "depois": [
+      "2023",
+      611
+     ]
+    }
+   ],
+   "graficos": [
+    {
+     "tipo": "colunas",
+     "titulo": "Vítimas de homicídio doloso em Londrina",
+     "como_ler": "Uma coluna por ano. Os números variam bastante de um ano para o outro; olhe a tendência, não um ano isolado.",
+     "rotulos": [
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023"
+     ],
+     "valores": [
+      47,
+      60,
+      73,
+      55,
+      65,
+      73
+     ],
+     "formato": "int"
+    }
+   ],
+   "falta": "A Sesp-PR não publica as ocorrências por bairro em formato aberto; por isso este relatório não mostra a distribuição pela cidade nem a Região Leste separada.",
+   "entenda": [
+    [
+     "Homicídio doloso",
+     "Quando alguém mata outra pessoa de propósito. Inclui feminicídios e homicídios dolosos no trânsito."
+    ],
+    [
+     "Taxa por 100 mil",
+     "Número de casos dividido pela população e multiplicado por 100 mil, para comparar cidades de tamanhos diferentes."
+    ]
+   ],
+   "fontes": [
+    {
+     "nome": "IPARDES, via Perfil de Londrina 2024",
+     "url": "https://repositorio.londrina.pr.gov.br/index.php/menu-planejamento/gpi/perfil-de-londrina-2024/60286-4-6-20/file"
+    },
+    {
+     "nome": "Prefeitura, via Bem Paraná",
+     "url": "https://www.bemparana.com.br/noticias/parana/cidadesdoparana/novo-plano-de-seguranca-em-londrina-une-forcas-policiais-e-promete-reduzir-crimes/"
+    },
+    {
+     "nome": "Sesp-PR (AEN)",
+     "url": "https://www.parana.pr.gov.br/aen/Noticia/Com-queda-de-24-nos-casos-Parana-alcanca-menor-taxa-de-homicidios-da-historia"
+    },
+    {
+     "nome": "Sesp-PR, roubos 2022-2023 (AEN, via Bem Paraná)",
+     "url": "https://www.bemparana.com.br/noticias/parana/municipios-mais-populosos-do-parana-registram-reducao-de-criminalidade-em-2023-com-destaque-para-queda-de-homicidios/"
+    },
+    {
+     "nome": "Sesp-PR, feminicídios (Banda B)",
+     "url": "https://www.bandab.com.br/?p=1837686"
+    }
+   ]
+  },
+  {
+   "id": "saude",
+   "titulo": "Saúde",
+   "icone": "cruz",
+   "ano": "2024–2025",
+   "pergunta": "Onde se cuidar?",
+   "resumo": "O primeiro atendimento pelo SUS é na UBS (posto de saúde) do bairro, e Londrina tem 54. Para internação, a cidade tem 30 hospitais e clínicas, com quase 2,5 mil leitos.",
+   "kpis": [
+    {
+     "valor": "54",
+     "rotulo": "Unidades Básicas de Saúde (UBS)",
+     "comp": "2024"
+    },
+    {
+     "valor": "2.486",
+     "rotulo": "leitos hospitalares",
+     "comp": "30 hospitais e clínicas (2024)"
+    },
+    {
+     "valor": "4,5",
+     "rotulo": "leitos por mil moradores",
+     "comp": "cálculo do projeto com a população de 2022"
+    },
+    {
+     "valor": "11,0",
+     "rotulo": "mortes de bebês por mil nascidos",
+     "comp": "mortalidade infantil, 2025"
+    }
+   ],
+   "graficos": [
+    {
+     "tipo": "mapa",
+     "fonte": "saude",
+     "titulo": "Saúde e farmácias perto do campus",
+     "como_ler": "Locais do mapa por distância da UTFPR. Saúde inclui UBS, clínicas, laboratórios e hospitais."
+    }
+   ],
+   "entenda": [
+    [
+     "UBS",
+     "Unidade Básica de Saúde, o \"postinho\": consultas, vacinas e encaminhamentos pelo SUS, de graça."
+    ],
+    [
+     "Mortalidade infantil",
+     "Bebês que morrem antes de completar 1 ano, para cada mil nascidos vivos."
+    ]
+   ],
+   "fontes": [
+    {
+     "nome": "Guia do Investidor 2026 (Prefeitura)",
+     "url": "https://repositorio.londrina.pr.gov.br/index.php/menu-planejamento/gpi/guia-do-investidor-2026-7/73306-copia-de-apresentacao-guia-do-investidor-2026-7/file"
+    },
+    {
+     "nome": "IBGE Cidades",
+     "url": "https://cidades.ibge.gov.br/brasil/pr/londrina/panorama"
+    },
+    {
+     "nome": "Mapa do UTFPR DataMap (OSM e Google Maps)",
+     "url": "#mapa"
+    }
+   ]
+  },
+  {
+   "id": "mobilidade",
+   "titulo": "Mobilidade",
+   "icone": "onibus",
+   "ano": "2024–2026",
+   "pergunta": "Como se locomover?",
+   "resumo": "O ônibus custa R$ 6,25 e a rede tem 142 linhas. Perto do campus passam 8 linhas. Londrina tem o dobro da média do Paraná de casas com ponto de ônibus na própria quadra.",
+   "kpis": [
+    {
+     "valor": "R$ 6,25",
+     "rotulo": "tarifa do ônibus desde janeiro de 2026",
+     "comp": "reajuste de 8,67%"
+    },
+    {
+     "valor": "142",
+     "rotulo": "linhas de ônibus na cidade",
+     "comp": "382 ônibus (TCGL 244, Londrisul 138)"
+    },
+    {
+     "valor": "2,34 mi",
+     "rotulo": "passageiros por mês",
+     "comp": "média de 2024"
+    },
+    {
+     "valor": "244.220",
+     "rotulo": "automóveis registrados",
+     "comp": "2024"
+    }
+   ],
+   "graficos": [
+    {
+     "tipo": "mapa",
+     "fonte": "onibus",
+     "titulo": "Linhas que passam perto do campus",
+     "como_ler": "Paradas de cada linha que aparecem no mapa, a até 3 km da UTFPR (dados oficiais do Bus2). Uma parada pode atender mais de uma linha. Veja o trajeto na aba Ônibus."
+    },
+    {
+     "tipo": "grupos",
+     "titulo": "Domicílios com ponto de ônibus na própria quadra (2022)",
+     "como_ler": "Percentual dos domicílios urbanos pesquisados que têm um ponto de ônibus ou van na face da quadra.",
+     "series": [
+      "Londrina",
+      "Paraná",
+      "Brasil"
+     ],
+     "rotulos": [
+      "Ponto de ônibus na quadra"
+     ],
+     "valores": [
+      [
+       19.9,
+       10.4,
+       9.4
+      ]
+     ],
+     "formato": "pct"
+    }
+   ],
+   "entenda": [
+    [
+     "Face da quadra",
+     "O lado do quarteirão onde fica a casa, da esquina até a outra esquina."
+    ],
+    [
+     "Terminal Central",
+     "Onde quase todas as linhas se encontram; dá para trocar de ônibus sem pagar outra passagem."
+    ]
+   ],
+   "fontes": [
+    {
+     "nome": "Bus2 (sistema oficial indicado pela CMTU)",
+     "url": "https://www.bus2.info/"
+    },
+    {
+     "nome": "Diário do Transporte (tarifa)",
+     "url": "https://diariodotransporte.com.br/2026/01/18/valor-da-passagem-de-onibus-em-londrina-pr-sobe-para-r-625-a-partir-desta-segunda-feira-19/"
+    },
+    {
+     "nome": "Perfil de Londrina 2026 (CMTU)",
+     "url": "https://repositorio.londrina.pr.gov.br/index.php/menu-planejamento/diretoria-de-planejamento/gpi/perfil-de-londrina-2026/75710-3-3-8-6/file"
+    },
+    {
+     "nome": "Perfil de Londrina 2025 (veículos)",
+     "url": "https://repositorio.londrina.pr.gov.br/index.php/menu-planejamento/gpi/perfil-de-londrina-2025/68705-3-3-1-5/file"
+    },
+    {
+     "nome": "IBGE/SIDRA, tabela 9584",
+     "url": "https://sidra.ibge.gov.br/tabela/9584"
+    }
+   ]
+  },
+  {
+   "id": "infraestrutura",
+   "titulo": "Infraestrutura",
+   "icone": "poste",
+   "ano": "2022",
+   "pergunta": "Como são as ruas?",
+   "resumo": "Quase todas as ruas de Londrina têm asfalto, iluminação, calçada e árvores, acima da média do Paraná e do Brasil. O ponto fraco é a acessibilidade: menos da metade das casas tem rampa para cadeirante na quadra.",
+   "kpis": [
+    {
+     "valor": "98,2%",
+     "rotulo": "dos domicílios em rua pavimentada",
+     "comp": "Paraná: 92,4% · Brasil: 89,3%"
+    },
+    {
+     "valor": "97,2%",
+     "rotulo": "com árvore na rua",
+     "comp": "Paraná: 83,1% · Brasil: 66,6%"
+    },
+    {
+     "valor": "44,4%",
+     "rotulo": "com rampa para cadeirante na quadra",
+     "comp": "Paraná: 38,5% · Brasil: 16,3%"
+    },
+    {
+     "valor": "128 km²",
+     "rotulo": "de área urbanizada",
+     "comp": "8% do município"
+    }
+   ],
+   "graficos": [
+    {
+     "tipo": "grupos",
+     "titulo": "O que existe na rua de casa (2022)",
+     "como_ler": "Percentual dos domicílios que têm cada item na face da quadra. Barras mais longas = melhor.",
+     "series": [
+      "Londrina",
+      "Paraná",
+      "Brasil"
+     ],
+     "rotulos": [
+      "Iluminação pública",
+      "Rua pavimentada",
+      "Calçada",
+      "Árvore na rua",
+      "Bueiro ou boca de lobo",
+      "Rampa para cadeirante"
+     ],
+     "valores": [
+      [
+       99.0,
+       98.4,
+       97.6
+      ],
+      [
+       98.2,
+       92.4,
+       89.3
+      ],
+      [
+       97.4,
+       88.8,
+       84.9
+      ],
+      [
+       97.2,
+       83.1,
+       66.6
+      ],
+      [
+       93.8,
+       83.9,
+       55.0
+      ],
+      [
+       44.4,
+       38.5,
+       16.3
+      ]
+     ],
+     "formato": "pct"
+    }
+   ],
+   "entenda": [
+    [
+     "Pesquisa do Entorno",
+     "No Censo 2022, o IBGE percorreu as quadras das áreas urbanas e anotou o que existe em frente a cada casa."
+    ],
+    [
+     "Bueiro",
+     "Abertura que recolhe a água da chuva; ajuda a evitar alagamentos."
+    ]
+   ],
+   "fontes": [
+    {
+     "nome": "IBGE/SIDRA, tabela 9584",
+     "url": "https://sidra.ibge.gov.br/tabela/9584"
+    },
+    {
+     "nome": "IBGE Cidades",
+     "url": "https://cidades.ibge.gov.br/brasil/pr/londrina/panorama"
+    }
+   ]
+  }
+ ]
+}

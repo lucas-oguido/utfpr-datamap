@@ -1,0 +1,75 @@
+{
+ "data_coleta": "2026-11-25 11:30",
+ "fonte": "OpenStreetMap + Google Maps (consultado em 25/11/2026)",
+ "licenca": "ODbL - © colaboradores do OpenStreetMap",
+ "centro": [
+  -51.11398,
+  -23.30761
+ ],
+ "raio_locais_m": 3000,
+ "contagem": {
+  "onibus": 171,
+  "academia": 23,
+  "lanche": 68,
+  "mercado": 70,
+  "construcao": 66,
+  "beleza": 87,
+  "pet": 39,
+  "farmacia": 25,
+  "educacao": 42,
+  "restaurante": 62,
+  "loja": 52,
+  "oficina": 55,
+  "bar": 36,
+  "lazer": 12,
+  "saude": 23,
+  "padaria": 31,
+  "banco": 6,
+  "lavanderia": 4,
+  "posto": 14,
+  "copiadora": 1
+ },
+ "por_distancia": {
+  "ate_1km": 118,
+  "1_a_2km": 312,
+  "2_a_3km": 457
+ },
+ "total_locais": 887,
+ "predios": 18,
+ "linhas": 8,
+ "por_fonte": {
+  "bus2": 171,
+  "google": 607,
+  "ambos": 85,
+  "osm": 24
+ },
+ "google": {
+  "consultado_em": "2026-11-25",
+  "buscas": 28,
+  "campos": [
+   "nome",
+   "endereço",
+   "tipo de comércio",
+   "situação (aberto/fechado)"
+  ],
+  "fechados_permanentes_removidos": [
+   "Lanchonete Rio Claro",
+   "Academia Force Fit Londrina",
+   "Mercado Bela Vista",
+   "Faculdade catuai"
+  ]
+ },
+ "pracas_criterio": "Praças com nome e área de pelo menos 2.000 m², mais áreas verdes sem nome com pelo menos 5.000 m² e rua de acesso; parquinhos e canteiros pequenos retirados.",
+ "onibus": {
+  "fonte": "Bus2 (sistema oficial indicado pela CMTU)",
+  "consultado_em": "2026-11-25",
+  "linhas": 8,
+  "paradas": 171
+ },
+ "deduplicacao": {
+  "data": "2026-11-25",
+  "criterio": "Google Maps como base; OSM só para praças, saúde e escolas, ou quando confirmado no Google",
+  "avisos_mesmo_endereco": 0,
+  "mesmo_endereco": "Fica o cadastro com a avaliação mais recente no Google Maps; empate: mais avaliações"
+ }
+}

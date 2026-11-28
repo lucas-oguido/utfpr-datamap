@@ -1,0 +1,75 @@
+decisao,id,nome,detalhe
+"sem nome no OSM, já há local do Google ao lado",21,beleza,
+"sem nome no OSM, já há local do Google ao lado",118,posto,
+"sem nome no OSM, já há local do Google ao lado",185,oficina,
+"sem nome no OSM, já há local do Google ao lado",539,beleza,
+"sem nome no OSM, já há local do Google ao lado",640,posto,
+confirmado pelo Google,64,Hella Confeitaria Artística,
+confirmado pelo Google,84,Multi Itens Soluções,
+confirmado pelo Google,85,GP Car Multimarcas,
+confirmado pelo Google,89,Terrasse Store,
+confirmado pelo Google,90,Fiumari Store,
+confirmado pelo Google,93,Autoleste Multimarcas,
+confirmado pelo Google,97,Maxi Pão,
+confirmado pelo Google,101,Roni Sucos,
+confirmado pelo Google,104,Juliana Costa,
+confirmado pelo Google,109,Audflex Aparelhos Auditivos,
+já estava na base pelo Google,110,FADD Restaurante,FADD Restaurante
+confirmado pelo Google,112,Dona Limpa Produtos de Limpeza,
+confirmado pelo Google,116,WR Multimarcas,
+confirmado pelo Google,120,Auto Center Pavão,
+confirmado pelo Google,140,G.A Lava Car e Estética Automotiva,
+confirmado pelo Google,156,Chácara Primavera,
+confirmado pelo Google,249,Oba Oba Queijos e Iogurtes,
+confirmado pelo Google,535,Robert Acqua Natação e Hidroginástica,
+confirmado pelo Google,550,Bike Rei,
+confirmado pelo Google,552,Restaurante Bom Gosto HU,
+confirmado pelo Google,613,Jalecos e Scrubs Purobranco,
+confirmado pelo Google,700,Casa de Carnes Cantinho do Assado,
+confirmado pelo Google,797,Floricultura Ornato Flores,
+confirmado pelo Google,811,Borracharia e Bicicletaria Nino Bikes,
+removido: não encontrado no Google,32,Casa de Carnes Gauchão,
+"removido: Google: a Droga Raia fica na Av. Jamil Scaff, 1360",47,Droga Raia,
+removido: repetido no OSM e fora do lugar,48,Droga Raia,
+removido: Google: só existe no Ouro Branco,50,Academia Power Fit,
+removido: não encontrado,75,Biggs,
+mantido: Google confirma o Max Atacadista Pioneiros (Av. dos Pioneiros, 2155),79,Max Atacadista,
+removido: não encontrado,80,MultiDog,
+removido: não encontrado,81,Best Pastel,
+removido: não encontrado,83,Forever,
+removido: não encontrado,86,Observe,
+removido: já estava na base pelo Google (Depósito Eliseu),114,Eliseu Contrução e Acabamento,
+removido: não encontrado,117,Adega Scaff,
+removido: não encontrado,122,Casa do Construtor,
+removido: fechado permanentemente,321,Borracharia do Renato,
+removido: não encontrado,461,Banco24Horas,
+"removido: atende dentro do Inspire Beauty Spa, que já está na base",545,Raissa Lacerda Makeup,
+removido: Google: no endereço funciona a Farmácia Super Popular HU,601,Farmácias Associadas,
+removido: não encontrado ali,609,Cacau Show,
+removido: Google: só existe na Av. Saul Elkind,611,Pastel da Márcia,
+removido: não encontrado,614,Sicoob,
+mantido: Google confirma as Farmácias São João da Av. Robert Koch (37),652,Farmácia São João,
+removido: não encontrado,807,Papelaria e Presentes,
+removido: fechado permanentemente,814,Salão Claudia Ferraz,
+mesmo lugar cadastrado duas vezes no Google,822,The Best açaí,fica: The Best Açaí - Aeroporto
+mesmo lugar cadastrado duas vezes no Google,472,Kamil Pet Shop,fica: Kannil Pet Shop
+mesmo lugar cadastrado duas vezes no Google,439,Posto Petrobras,fica: Posto Ceasa
+mesmo lugar cadastrado duas vezes no Google,639,Shell,fica: Posto G3X Indusville
+mesmo lugar cadastrado duas vezes no Google,670,Loja Shell Select - POSTO SHELL - AUTO POSTO XADAI LTDA,fica: Posto Alvorada
+mesmo lugar cadastrado duas vezes no Google,596,Escola de Educação Especial Santa Rita,fica: APAE Londrina - Associação de Pais e Amigos dos Excepcionais de Londrina
+novo do Google,999,Droga Raia,
+já existia,,Farmácia Associadas Zona Leste,
+novo do Google,1000,Cacau Show Avenida São João,
+mesmo endereço: fica o cadastro com avaliação mais recente no Google,73,Lotérica Tubarão,"Lotérica Jardim da Sorte tem avaliação de 1 mês atrás; esta, de 7 meses"
+mesmo endereço: fica o cadastro com avaliação mais recente no Google,126,MERCADO DO PARREIRA,sem avaliações; o Google mostra o AX Carne primeiro no endereço
+mesmo endereço: fica o cadastro com avaliação mais recente no Google,151,Barbearia style man,última avaliação há 5 anos; Resenha Barbearia é o cadastro novo
+mesmo endereço: fica o cadastro com avaliação mais recente no Google,196,Prime Barbearia,"última avaliação há 4 anos; Revoada, há 9 meses"
+mesmo endereço: fica o cadastro com avaliação mais recente no Google,216,Farmácia MasterFarma Premium,"última avaliação há 1 ano; Super Popular, há 1 mês"
+mesmo endereço: fica o cadastro com avaliação mais recente no Google,310,Farmácia Avenida,"última avaliação há 3 anos; Drogamais, há 1 ano"
+mesmo endereço: fica o cadastro com avaliação mais recente no Google,325,Loja de Materiais Elétrico / FHJ,"última avaliação há 7 anos; Duque Luz, há 3 anos"
+mesmo endereço: fica o cadastro com avaliação mais recente no Google,373,Markao Pet Shop,"última avaliação há 5 anos; Planeta Pet, há 8 meses"
+mesmo endereço: fica o cadastro com avaliação mais recente no Google,602,Restaurante Tok de Casa,"última avaliação há 2 anos; Quintal do Sabor, há 1 mês"
+mesmo endereço: fica o cadastro com avaliação mais recente no Google,733,Supermercado Boralli,empate em 4 anos; Carioca tem 137 avaliações contra 4
+reclassificado (Google: loja de artigos domésticos),129,Mini Mercado Todo Dia,mercado -> loja
+"mesmo endereço: os dois têm avaliações nos últimos 3 meses, ficam",813,Aeropet Pet Shop / American Pitbull Pet Shop,
+"mesma escola com dois nomes (Rua Akeo Hasuda, 285): juntados; posição do terreno desenhado no OSM",16,Colégio Estadual Profesor Maria do Carmo Ambrózio (OSM),= Colégio Estadual Acquaville (Google)
