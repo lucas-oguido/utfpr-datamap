@@ -40,8 +40,7 @@ utfpr-datamap/
 │   └── predios_osm.geojson     contornos brutos dos prédios
 ├── docs/
 │   └── UTFPR-DataMap-arquitetura.pdf   resumo de 2 páginas de como o projeto funciona
-├── .gitignore                  arquivos que o Git deve ignorar
-└── .nojekyll                   avisa o GitHub Pages para publicar os arquivos como estão
+└── .gitignore                  arquivos que o Git deve ignorar
 ```
 
 O `index.html` funciona sozinho: dá para abrir com dois cliques, porque ele traz uma cópia dos dados.
@@ -135,7 +134,9 @@ Se puder, cadastre o local também no OpenStreetMap (openstreetmap.org, botão "
 
 ### 5. Publicar no GitHub Pages
 
-Nos comandos e endereços abaixo, troque `SEU-USUARIO` pelo seu nome de usuário do GitHub.
+O projeto já está publicado em https://lucas-oguido.github.io/utfpr-datamap/ (repositório https://github.com/lucas-oguido/utfpr-datamap). Para atualizar, envie os arquivos alterados pelo site do GitHub ("Add file > Upload files", dentro da pasta certa) ou pelo terminal; o site muda em um ou dois minutos.
+
+Para publicar uma cópia em outra conta: nos comandos e endereços abaixo, troque `SEU-USUARIO` pelo seu nome de usuário do GitHub.
 
 1. Crie um repositório público no GitHub (ex.: `utfpr-datamap`).
 2. Envie todos os arquivos da pasta. Pelo site, use "Add file > Upload files". Pelo terminal:
@@ -149,7 +150,7 @@ Nos comandos e endereços abaixo, troque `SEU-USUARIO` pelo seu nome de usuário
    ```
 3. No repositório, vá em Settings > Pages > Source: "Deploy from a branch", branch `main`, pasta `/ (root)`.
 4. Em um ou dois minutos, o site fica no ar em `https://SEU-USUARIO.github.io/utfpr-datamap/`.
-5. Abra o `index.html`, procure com Ctrl+F a linha `const REPO_URL = '';` e coloque o endereço do repositório entre as aspas, por exemplo `const REPO_URL = 'https://github.com/SEU-USUARIO/utfpr-datamap';`. Envie o arquivo de novo. A aba Sobre passa a mostrar o link "Código, metodologia e limitações". Enquanto o endereço estiver vazio, esse link não aparece.
+5. Abra o `index.html`, procure com Ctrl+F a linha `const REPO_URL = ` e coloque o endereço do repositório entre as aspas, por exemplo `const REPO_URL = 'https://github.com/SEU-USUARIO/utfpr-datamap';`. Envie o arquivo de novo. A aba Sobre passa a mostrar o link "Código, metodologia e limitações". Enquanto o endereço estiver vazio, esse link não aparece.
 
 ## Categorias
 
